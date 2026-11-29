@@ -13,7 +13,7 @@
 2001:19f0:ac01:170:5400:2ff:fec8:72c8   # dns.nextdns.io
 2001:19f0:b001:1bb:5400:2ff:fec8:6dcc   # dns.nextdns.io
 2001:19f0:b001:322:5400:2ff:fe2b:4238   # tor.vasi.li
-2001:19f0:b001:8fa:5400:3ff:fe8b:d05c   # ca-yyc.doh.sb
+2001:19f0:b001:8fa:5400:3ff:fe8b:d05c   # ca-yyc.doh.sb, doh.dns.sb
 2001:19f0:b002:537:5400:5ff:fe7b:226e   # dns.kusoneko.moe
 2001:19f0:b400:1d8c:5400:4ff:fe11:b15a  # helios.plan9-dns.com
 2001:1a88:10:ffff::1                    # doh.quickline.ch, dot.quickline.ch
@@ -58,8 +58,7 @@
 2001:4ba0:cafe:745::19                  # dns.expert
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
-2001:550:2:6f::f3:2                     # doh1.b-cdn.net, doh2.b-cdn.net
-2001:558:fd00:ca::5                     # doh.xfinity.com, doh2.gslb2.xfinity.com
+2001:558:fd00:ca::a                     # doh.xfinity.com, doh2.gslb2.xfinity.com
 2001:558:fe21:6b:96:113:151:145         # dot.xfinity.com
 2001:578:3f::30                         # doh.cox.net, dot.cox.net
 2001:620:0:ff::2                        # dns.switch.ch
@@ -95,7 +94,7 @@
 2001:8d8:100f:f000::200                 # project-evoex.de
 2001:910:800::12                        # ns0.fdn.fr
 2001:910:800::40                        # ns1.fdn.fr
-2001:9e8:4003:3c2c:6b4:feff:fe9b:eb1d   # area51.mywire.org
+2001:9e8:4003:54b9:6b4:feff:fe9b:eb1d   # area51.mywire.org
 2001:9e8:4039:7761:21a:8cff:fe43:9654   # adguard.bitteeinbyte.de
 2001:a18:1::29                          # dnspub.restena.lu
 2001:a60::53:1                          # dns.mnet-online.de
@@ -110,6 +109,7 @@
 2001:bc8:710:1efa:dc00:ff:fe34:a339     # fr-dns1.bancuh.com
 2001:de4::101                           # dns.twnic.tw
 2001:de4::102                           # dns.twnic.tw
+2001:df1:7880:100::22c                  # dns.23-4.cn
 2001:df1:801:a022::c4:a                 # hkg01.dnscry.pt
 2001:df2:d40:29::2                      # isb01.dnscry.pt
 2001:df4:1840:9f::a                     # jhb01.dnscry.pt
@@ -117,7 +117,7 @@
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:e5c::10                   # dns.surobe.com
-2003:180:2:7000:0:4:0:53                # dns.telekom.de
+2003:180:2::4:0:53                      # dns.telekom.de
 2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
@@ -160,8 +160,8 @@
 2403:3a00:201:1c:49:212:198:51          # catchen121299.top, dns.daarrk.tech, johneldenring.lol, las-vegas.privacy-dns.pw, luxembourg.privacy-dns.pw, maqgie.xyz, romania.privacy-dns.pw, switzerland.privacy-dns.pw, tujenasnaszato.xyz, united-arab-emirates.privacy-dns.pw
 2403:3a00:201:1e:49:212:207:51          # adg.yybyy.wiki, ads.hunga1k47.com, ag.brianlee.fun, dns-free.link, dns.mathewakhil.online, quic.lol
 2403:cfc0:1004::b5b:47ff                # tpe01.dnscry.pt
-2404:2280:187:0:3::40c                  # iterator.lazada.com
-2404:2280:187:0:3::40d                  # iterator.lazada.com
+2404:2280:1b4:0:3::54                   # iterator.lazada.com
+2404:2280:1b4:0:3::55                   # iterator.lazada.com
 2404:9400:1:0:216:3eff:fef6:7194        # bne01.dnscry.pt
 2404:9400:214e:ea00::1                  # syd.adfilter.net
 2404:9400:41a9:4800::1                  # per.adfilter.net
@@ -200,8 +200,8 @@
 2600:1f28:14:800:36e8:b1d:2ef6:ff0b     # dns.api.globus.org
 2600:1f28:14:801:3a33:8685:9742:420f    # dns.api.globus.org
 2600:1f28:14:802:2a42:9a89:ccea:8427    # dns.api.globus.org
-2600:1f28:60:800:20c6:d5af:9f6f:650d    # dns.api.test.globuscs.info
 2600:1f28:60:800:7f96:b1d7:b6e5:14bc    # dns.api.preview.globus.org
+2600:1f28:60:800:865c:2f8:b40a:6cf7     # dns.api.test.globuscs.info
 2600:1f28:60:800:9f50:4a5d:fd55:37d2    # dns.api.sandbox.globuscs.info
 2600:1f28:60:800:b658:e757:ad0d:40b5    # dns.api.staging.globuscs.info
 2600:1f28:60:800:b8d6:6bb1:8d25:5d02    # dns.api.integration.globuscs.info
@@ -232,14 +232,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:28a3:4600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:5600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:6600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:8000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:e000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:ec00:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:f800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:fa00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:6200:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:8600:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:9000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:9c00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:a00:f:5c7a:55c0:93a1     # eth.link
+2600:9000:2044:a200:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:c600:f:5c7a:55c0:93a1    # eth.link
+2600:9000:2044:fc00:f:5c7a:55c0:93a1    # eth.link
 2602:f7f8:2:c::a                        # nyc01.dnscry.pt
 2602:f7f8:7:d::a                        # lax01.dnscry.pt
 2602:f7f8:b:401::a                      # mia01.dnscry.pt
@@ -256,7 +256,6 @@
 2602:fed2:fb0:6d::1                     # yvr01.dnscry.pt
 2602:fed2:fe0:283::1                    # yyc01.dnscry.pt
 2602:ff75:7:b79::b4b4                   # lax02.dnscry.pt
-2602:ffbb:100:4::2                      # doh.dns.sb
 2603:1040:a03:3::90                     # doh.technochat.in
 2603:c020:4000:3d34:6160:20db:353b:24d3 # o.rsaikat.com
 2603:c020:4002:be00:780d:ac99:b43f:299a # dns.stevenz.net, doh.sz-dns.com
@@ -297,227 +296,22 @@
 2605:380:56:6::1                        # dns.nextdns.io
 2605:380:57:613::5                      # dns.nextdns.io
 2605:380:58:554::1                      # dns.nextdns.io
-2605:3b80:cad:ec89::1                   # dns.nextdns.io
+2605:3b80:cad:ec89::1                   # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
 2605:6f01:2000:12c::232                 # dns.stevenz.net, doh.sz-dns.com
 2605:7980:0:6412::1                     # dns.nextdns.io
 2605:80:8:8::                           # ag.ff0x.ca
 2606:1a40::11                           # family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com
 2606:1a40::22                           # dns.controld.com
-2606:2040:140:131::2                    # ada.openbld.net
-2606:2040:1800:bb::2                    # ada.openbld.net
 2606:4700:10::6814:1f1b                 # arashi.eu.org, ns.net.kg
 2606:4700:10::ac42:acae                 # arashi.eu.org, ns.net.kg
+2606:4700:130:436c:6f75:6466:6c61:7265  # 003153.xyz, 0ms.dev, adg.khon.dev, adg.tshost.no, adguard-dns.com, adguard-kartoffel.zernico.de, adguard.kasbot.net, adguard.quydang.name.vn, adguard.twotigers.xyz, ahadns.net, armorrush.eu.org, basic.bravedns.com, bazooki-infra.dev, blitz-setup.ahadns.com, bravedns.com, chuncheon.dnsovertor.cc, commons.host, comss.one, crypto.sx, darya.persiannit.net, dns-public.ibakerserver.pt, dns-secondary.cloudnx.cloud, dns.7sec.com.br, dns.baishiyuan.cn, dns.blaumer.dev, dns.bmwhocking.com, dns.chriswservers.com, dns.cryptomize.com, dns.cynthialabs.net, dns.dallinbryce.com, dns.dgea.fr, dns.dotnet.win, dns.edison42.dev, dns.filipccz.eu, dns.furrydns.de, dns.hanahira.dev, dns.haoxuan.xyz, dns.iki.my.id, dns.jhangy.us, dns.jstockley.com, dns.kosan.moe, dns.mayx.eu.org, dns.npsolution.it, dns.paesa.es, dns.pari.network, dns.paulo.nom.za, dns.pizzari.me, dns.rabbitdns.org, dns.rayanbab.com, dns.rotunneling.net, dns.silen.org, dns.silentlybren.com, dns.superstefan.win, dns.unerror.network, dns.xlion.tw, dns.xuming.studio, dnsforfamily.com, dnsguard.pub, doh-de.blahdns.com, doh-ipv6.crypto.sx, doh-sg.blahdns.com, doh.angry.im, doh.asagiri.moe, doh.ccb-net.it, doh.centraleu.pi-dns.com, doh.crypto.sx, doh.disconnect.app, doh.eastas.pi-dns.com, doh.eastau.pi-dns.com, doh.eastus.pi-dns.com, doh.northeu.pi-dns.com, doh.pi-dns.com, doh.runsel.id, doh.serverhost.no, doh.syshero.org, doh.tiarap.org, doh.westus.pi-dns.com, doh.xyz, dot.centraleu.pi-dns.com, dot.eastas.pi-dns.com, dot.eastau.pi-dns.com, dot.eastus.pi-dns.com, dot.northeu.pi-dns.com, dot.westus.pi-dns.com, easyhandshake.com, family.rabbitdns.org, free.bravedns.com, gztech.me, home-server.store, ivnkn.xyz, japan.dnsovertor.cc, jkdns.me, kaiwu.xyz, lewsha.lol, lindung.pp.ua, loadlow.me, lukscasino-542-tr.xyz, mabuktogel.business, mabuktogel.cards, mabuktogel.creditcard, mabuktogel.limited, mabuktogel.marketing, mabuktogel.properties, mabuktogel.solutions, netcup.mismat.ch, o1.lt, odoh.crypto.sx, okado.online, paulo.nom.za, pm7051-br.xyz, polisitogel.contractors, polisitogel.living, polisitogel.webcam, pooblet.co.za, puredns.org, r1bnc.com, regiopolis.cloud, rockwell.website, security.rabbitdns.org, seoul.dnsovertor.cc, sundalandia.pp.ua, takhtakh.domyah.net, urology.wiki, virga.pp.ua, www.maxfong.cc, xn--durhre-yxa.de
 2606:4700:20::681a:443                  # v.recipes
 2606:4700:20::681a:543                  # v.recipes
 2606:4700:20::681a:e1e                  # basic.rethinkdns.com, rethinkdns.com, sky.rethinkdns.com
 2606:4700:20::681a:f1e                  # basic.rethinkdns.com, rethinkdns.com, sky.rethinkdns.com
 2606:4700:20::ac43:45c8                 # v.recipes
 2606:4700:20::ac43:46fe                 # basic.rethinkdns.com, rethinkdns.com, sky.rethinkdns.com
-2606:4700:3030::6815:1568               # adguard.kasbot.net
-2606:4700:3030::6815:1a7c               # doh.centraleu.pi-dns.com, doh.eastas.pi-dns.com, doh.eastau.pi-dns.com, doh.eastus.pi-dns.com, doh.northeu.pi-dns.com, doh.pi-dns.com, doh.westus.pi-dns.com, dot.centraleu.pi-dns.com, dot.eastas.pi-dns.com, dot.eastau.pi-dns.com, dot.eastus.pi-dns.com, dot.northeu.pi-dns.com, dot.westus.pi-dns.com
-2606:4700:3030::6815:250f               # dns.superstefan.win
-2606:4700:3030::6815:3191               # darya.persiannit.net
-2606:4700:3030::6815:36aa               # dns.xlion.tw
-2606:4700:3030::6815:3790               # gztech.me
-2606:4700:3030::6815:3825               # mabuktogel.limited
-2606:4700:3030::6815:3dbc               # dns.iki.my.id
-2606:4700:3030::6815:3fd9               # regiopolis.cloud
-2606:4700:3030::6815:48b9               # 0ms.dev
-2606:4700:3030::ac43:8608               # doh.syshero.org
-2606:4700:3030::ac43:8623               # adguard.quydang.name.vn
-2606:4700:3030::ac43:8ba4               # commons.host
-2606:4700:3030::ac43:9866               # xn--durhre-yxa.de
-2606:4700:3030::ac43:9913               # dns.rabbitdns.org, family.rabbitdns.org, security.rabbitdns.org
-2606:4700:3030::ac43:99db               # 0ms.dev
-2606:4700:3030::ac43:a208               # dns.dgea.fr
-2606:4700:3030::ac43:a3aa               # darya.persiannit.net
-2606:4700:3030::ac43:ac0c               # regiopolis.cloud
-2606:4700:3030::ac43:d12f               # rockwell.website
-2606:4700:3030::ac43:d1ad               # dns.silentlybren.com
-2606:4700:3030::ac43:de7e               # takhtakh.domyah.net
-2606:4700:3030::ac43:df15               # 003153.xyz
-2606:4700:3031::6815:10ad               # dns.rayanbab.com
-2606:4700:3031::6815:15ed               # mabuktogel.properties
-2606:4700:3031::6815:1823               # doh-de.blahdns.com, doh-sg.blahdns.com
-2606:4700:3031::6815:1f3a               # dns-secondary.cloudnx.cloud
-2606:4700:3031::6815:2767               # adguard-kartoffel.zernico.de
-2606:4700:3031::6815:2945               # home-server.store
-2606:4700:3031::6815:2e24               # adg.khon.dev
-2606:4700:3031::6815:37fa               # dns.hanahira.dev
-2606:4700:3031::6815:3e9e               # dns.silen.org
-2606:4700:3031::6815:4134               # doh.disconnect.app
-2606:4700:3031::6815:4868               # dns.dotnet.win
-2606:4700:3031::6815:4b36               # kaiwu.xyz
-2606:4700:3031::6815:4f6c               # armorrush.eu.org
-2606:4700:3031::6815:532e               # ivnkn.xyz
-2606:4700:3031::6815:53d8               # mabuktogel.business
-2606:4700:3031::6815:5d50               # bazooki-infra.dev
-2606:4700:3031::6815:5e7e               # dnsforfamily.com
-2606:4700:3031::6815:df1                # o1.lt
-2606:4700:3031::ac43:8582               # o1.lt
-2606:4700:3031::ac43:8809               # polisitogel.webcam
-2606:4700:3031::ac43:8bab               # lukscasino-542-tr.xyz
-2606:4700:3031::ac43:8caf               # dns.xlion.tw
-2606:4700:3031::ac43:9016               # dnsguard.pub
-2606:4700:3031::ac43:9522               # gztech.me
-2606:4700:3031::ac43:999e               # chuncheon.dnsovertor.cc, japan.dnsovertor.cc, seoul.dnsovertor.cc
-2606:4700:3031::ac43:9d36               # dns.paulo.nom.za, paulo.nom.za
-2606:4700:3031::ac43:ac5e               # dns-public.ibakerserver.pt
-2606:4700:3031::ac43:af34               # dns-secondary.cloudnx.cloud
-2606:4700:3031::ac43:c6b9               # dns.unerror.network
-2606:4700:3031::ac43:c96a               # mabuktogel.properties
-2606:4700:3031::ac43:d4d6               # dns.filipccz.eu
-2606:4700:3031::ac43:d50d               # dns.iki.my.id
-2606:4700:3031::ac43:d6e3               # dns.rayanbab.com
-2606:4700:3031::ac43:d84d               # adguard.twotigers.xyz
-2606:4700:3031::ac43:d938               # dns.bmwhocking.com
-2606:4700:3031::ac43:d977               # dns.mayx.eu.org
-2606:4700:3032::6815:1e1                # xn--durhre-yxa.de
-2606:4700:3032::6815:20a8               # dns.rabbitdns.org, family.rabbitdns.org, security.rabbitdns.org
-2606:4700:3032::6815:2a7e               # dns.dgea.fr
-2606:4700:3032::6815:2f7                # dns.pizzari.me
-2606:4700:3032::6815:2fb7               # doh.xyz
-2606:4700:3032::6815:30e2               # ahadns.net
-2606:4700:3032::6815:34ee               # easyhandshake.com
-2606:4700:3032::6815:380e               # dns.baishiyuan.cn
-2606:4700:3032::6815:3dfe               # dns.mayx.eu.org
-2606:4700:3032::6815:48ee               # mabuktogel.cards
-2606:4700:3032::6815:ebe                # dns.7sec.com.br
-2606:4700:3032::ac43:8841               # doh.centraleu.pi-dns.com, doh.eastas.pi-dns.com, doh.eastau.pi-dns.com, doh.eastus.pi-dns.com, doh.northeu.pi-dns.com, doh.pi-dns.com, doh.westus.pi-dns.com, dot.centraleu.pi-dns.com, dot.eastas.pi-dns.com, dot.eastau.pi-dns.com, dot.eastus.pi-dns.com, dot.northeu.pi-dns.com, dot.westus.pi-dns.com
-2606:4700:3032::ac43:8912               # dns.silen.org
-2606:4700:3032::ac43:9034               # adguard-kartoffel.zernico.de
-2606:4700:3032::ac43:9a3d               # dns.cynthialabs.net
-2606:4700:3032::ac43:a02a               # dns.7sec.com.br
-2606:4700:3032::ac43:b0ab               # mabuktogel.limited
-2606:4700:3032::ac43:b3b6               # dns.rotunneling.net
-2606:4700:3032::ac43:b630               # mabuktogel.business
-2606:4700:3032::ac43:bc50               # dns.edison42.dev
-2606:4700:3032::ac43:ca69               # dns.superstefan.win
-2606:4700:3032::ac43:d97d               # blitz-setup.ahadns.com
-2606:4700:3032::ac43:df24               # adg.khon.dev
-2606:4700:3032::ac43:df4d               # pm7051-br.xyz
-2606:4700:3033::6815:101f               # lindung.pp.ua
-2606:4700:3033::6815:2290               # adg.tshost.no
-2606:4700:3033::6815:26f6               # doh.runsel.id
-2606:4700:3033::6815:29c2               # doh.angry.im
-2606:4700:3033::6815:3912               # urology.wiki
-2606:4700:3033::6815:3fe5               # dns-public.ibakerserver.pt
-2606:4700:3033::6815:4672               # 003153.xyz
-2606:4700:3033::6815:491e               # dns.paulo.nom.za, paulo.nom.za
-2606:4700:3033::6815:5fc7               # adguard-dns.com
-2606:4700:3033::6815:60a                # adguard.quydang.name.vn
-2606:4700:3033::6815:836                # dns.dallinbryce.com
-2606:4700:3033::6815:899                # lukscasino-542-tr.xyz
-2606:4700:3033::6815:a3f                # doh.asagiri.moe
-2606:4700:3033::ac43:9e4d               # urology.wiki
-2606:4700:3033::ac43:a3a8               # polisitogel.contractors
-2606:4700:3033::ac43:a60e               # lindung.pp.ua
-2606:4700:3033::ac43:b5a8               # dns.dotnet.win
-2606:4700:3033::ac43:bbd5               # mabuktogel.cards
-2606:4700:3033::ac43:c17e               # doh.ccb-net.it
-2606:4700:3033::ac43:c65c               # dns.xuming.studio
-2606:4700:3034::6815:172f               # rockwell.website
-2606:4700:3034::6815:2ac6               # pooblet.co.za
-2606:4700:3034::6815:2bbc               # dns.kosan.moe
-2606:4700:3034::6815:2bd                # www.maxfong.cc
-2606:4700:3034::6815:2c68               # dns.unerror.network
-2606:4700:3034::6815:2e98               # crypto.sx, doh-ipv6.crypto.sx, doh.crypto.sx, odoh.crypto.sx
-2606:4700:3034::6815:31ea               # basic.bravedns.com, bravedns.com, free.bravedns.com
-2606:4700:3034::6815:331                # dns.jhangy.us
-2606:4700:3034::6815:3545               # dns.silentlybren.com
-2606:4700:3034::6815:357e               # dns.filipccz.eu
-2606:4700:3034::6815:39ea               # doh.ccb-net.it
-2606:4700:3034::6815:3dd                # chuncheon.dnsovertor.cc, japan.dnsovertor.cc, seoul.dnsovertor.cc
-2606:4700:3034::6815:3e07               # blitz-setup.ahadns.com
-2606:4700:3034::6815:4663               # takhtakh.domyah.net
-2606:4700:3034::6815:4d1c               # jkdns.me
-2606:4700:3034::6815:524d               # dns.xuming.studio
-2606:4700:3034::6815:56b2               # pm7051-br.xyz
-2606:4700:3034::6815:5970               # lewsha.lol
-2606:4700:3034::6815:5b0e               # doh.tiarap.org
-2606:4700:3034::6815:603e               # dns.blaumer.dev
-2606:4700:3034::6815:887                # comss.one
-2606:4700:3034::ac43:8c5e               # crypto.sx, doh-ipv6.crypto.sx, doh.crypto.sx, odoh.crypto.sx
-2606:4700:3034::ac43:90b6               # doh.asagiri.moe
-2606:4700:3034::ac43:93b2               # adguard-dns.com
-2606:4700:3034::ac43:a1b0               # adg.tshost.no
-2606:4700:3034::ac43:a495               # doh.tiarap.org
-2606:4700:3034::ac43:a93b               # polisitogel.living
-2606:4700:3034::ac43:abcd               # doh.xyz
-2606:4700:3034::ac43:b69a               # dns.paesa.es
-2606:4700:3034::ac43:bc78               # comss.one
-2606:4700:3034::ac43:c181               # r1bnc.com
-2606:4700:3034::ac43:c394               # basic.bravedns.com, bravedns.com, free.bravedns.com
-2606:4700:3034::ac43:c880               # sundalandia.pp.ua
-2606:4700:3034::ac43:cf99               # bazooki-infra.dev
-2606:4700:3034::ac43:d6d2               # kaiwu.xyz
-2606:4700:3034::ac43:dcfd               # mabuktogel.creditcard
-2606:4700:3035::6815:1bf4               # mabuktogel.solutions
-2606:4700:3035::6815:2e12               # dns.pari.network
-2606:4700:3035::6815:3cc6               # sundalandia.pp.ua
-2606:4700:3035::6815:413a               # loadlow.me
-2606:4700:3035::6815:42d6               # doh.serverhost.no
-2606:4700:3035::6815:4523               # dns.jstockley.com
-2606:4700:3035::6815:4bb0               # dns.rotunneling.net
-2606:4700:3035::6815:4ea                # dns.cynthialabs.net
-2606:4700:3035::6815:4f43               # polisitogel.living
-2606:4700:3035::6815:5734               # virga.pp.ua
-2606:4700:3035::ac43:8179               # dns.haoxuan.xyz
-2606:4700:3035::ac43:81e6               # dns.pizzari.me
-2606:4700:3035::ac43:87fb               # dnsforfamily.com
-2606:4700:3035::ac43:8cf9               # lewsha.lol
-2606:4700:3035::ac43:8d85               # virga.pp.ua
-2606:4700:3035::ac43:9b84               # dns.furrydns.de
-2606:4700:3035::ac43:9cdf               # dns.dallinbryce.com
-2606:4700:3035::ac43:a6d4               # doh.angry.im
-2606:4700:3035::ac43:afaf               # dns.baishiyuan.cn
-2606:4700:3035::ac43:b84c               # dns.kosan.moe
-2606:4700:3035::ac43:bc3e               # ahadns.net
-2606:4700:3035::ac43:c15a               # dns.npsolution.it
-2606:4700:3035::ac43:cd76               # easyhandshake.com
-2606:4700:3035::ac43:d8bd               # doh-de.blahdns.com, doh-sg.blahdns.com
-2606:4700:3035::ac43:de8b               # dns.pari.network
 2606:4700:3036::6815:10f9               # dns.xiumu.org
-2606:4700:3036::6815:161f               # netcup.mismat.ch
-2606:4700:3036::6815:196d               # doh.syshero.org
-2606:4700:3036::6815:210e               # commons.host
-2606:4700:3036::6815:590f               # dns.furrydns.de
-2606:4700:3036::6815:5ddd               # adguard.twotigers.xyz
-2606:4700:3036::6815:5f5f               # dnsguard.pub
-2606:4700:3036::ac43:8191               # www.maxfong.cc
-2606:4700:3036::ac43:823f               # dns.jhangy.us
-2606:4700:3036::ac43:8982               # dns.chriswservers.com
-2606:4700:3036::ac43:8d26               # doh.runsel.id
-2606:4700:3036::ac43:8fad               # mabuktogel.solutions
-2606:4700:3036::ac43:9118               # armorrush.eu.org
-2606:4700:3036::ac43:9896               # mabuktogel.marketing
-2606:4700:3036::ac43:a463               # doh.serverhost.no
-2606:4700:3036::ac43:ca32               # netcup.mismat.ch
-2606:4700:3036::ac43:d608               # ivnkn.xyz
-2606:4700:3037::6815:112a               # mabuktogel.creditcard
-2606:4700:3037::6815:1ee                # mabuktogel.marketing
-2606:4700:3037::6815:2023               # dns.paesa.es
-2606:4700:3037::6815:20f5               # dns.edison42.dev
-2606:4700:3037::6815:2a9                # dns.haoxuan.xyz
-2606:4700:3037::6815:318f               # polisitogel.contractors
-2606:4700:3037::6815:3640               # polisitogel.webcam
-2606:4700:3037::6815:39ed               # r1bnc.com
-2606:4700:3037::6815:4828               # dns.cryptomize.com
-2606:4700:3037::6815:49eb               # dns.npsolution.it
-2606:4700:3037::6815:4b4c               # dns.bmwhocking.com
-2606:4700:3037::6815:4ecf               # dns.chriswservers.com
-2606:4700:3037::6815:50e1               # okado.online
-2606:4700:3037::ac43:8cab               # doh.disconnect.app
-2606:4700:3037::ac43:9a86               # okado.online
-2606:4700:3037::ac43:a590               # pooblet.co.za
-2606:4700:3037::ac43:ad9c               # dns.blaumer.dev
-2606:4700:3037::ac43:aecb               # dns.cryptomize.com
-2606:4700:3037::ac43:aed2               # dns.hanahira.dev
-2606:4700:3037::ac43:bcf4               # loadlow.me
-2606:4700:3037::ac43:bdc7               # home-server.store
-2606:4700:3037::ac43:c5f2               # adguard.kasbot.net
-2606:4700:3037::ac43:cb9c               # dns.jstockley.com
-2606:4700:3037::ac43:cbe2               # jkdns.me
 2606:4700:3037::ac43:d956               # dns.xiumu.org
 2606:4700:3108::ac42:2859               # ns.mtsoln.com
 2606:4700:3108::ac42:2ba7               # ns.mtsoln.com
@@ -557,6 +351,7 @@
 2606:a8c0:3:202::a                      # geg01.dnscry.pt
 2606:fc40:4003:f::a                     # sin03.dnscry.pt
 2607:5300:205:200::4b24                 # dns.asysec.com
+2607:5300:20e:a100::                    # doh1.b-cdn.net, doh2.b-cdn.net
 2607:5300:60:8449:31:ffff:ffff:ffff     # mailer.amlegion.org
 2607:9000:700:1030::a                   # phx01.dnscry.pt
 2607:a680:6:f016::3a25                  # den01.dnscry.pt
@@ -1077,7 +872,7 @@
 2803:f800:54::2                         # dooh.cloudflare-dns.com
 2a00:11c0:20:429::5                     # dns.nextdns.io
 2a00:11c0:21::53                        # dns.nextdns.io
-2a00:11c0:39:353::3                     # chromium.dns.nextdns.io, dns.nextdns.io, dns1.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2a00:11c0:39:353::3                     # dns.nextdns.io
 2a00:5980:94::71                        # dns.circl.lu
 2a00:6a00:ad1:806::83                   # dns.cert.ee
 2a00:6a00:ad1:806::86                   # dns.cert.ee
@@ -1166,6 +961,7 @@
 2a01:4f9:2b:1305::2                     # dns.froth.zone
 2a01:4f9:c010:2b9f::2                   # fuchur.pentament.de
 2a01:4f9:c010:9863::1                   # resolver-eu.haringstad.com
+2a01:4f9:c010:d7f4::1                   # dns.anon.no
 2a01:4f9:c010:e00e::2                   # dns.vaioswolke.xyz
 2a01:4f9:c011:aa31::1                   # kids.ns.nwps.fi
 2a01:4f9:c011:addc::1                   # dns.braene.com
@@ -1241,6 +1037,7 @@
 2a02:26f7:98:0:ace0:5b08::              # mask-h2.icloud.com, mask.icloud.com
 2a02:26f7:98:0:ace0:5b0a::              # mask-h2.icloud.com, mask.icloud.com
 2a02:26f7:98:0:ace0:5b0b::              # mask-h2.icloud.com, mask.icloud.com
+2a02:26f7:98:0:ace0:5b0c::              # mask-h2.icloud.com, mask.icloud.com
 2a02:26f7:98:0:ace0:5b0d::              # mask-h2.icloud.com, mask.icloud.com
 2a02:26f7:98:0:ace0:5b0f::              # mask-h2.icloud.com, mask.icloud.com
 2a02:27ae:8000::2a1                     # mil01.dnscry.pt
@@ -1257,6 +1054,7 @@
 2a02:88:1:e:807::101                    # dns.cert.ee
 2a02:88:1:e:807::99                     # dns.cert.ee
 2a02:958:10:2000:213:166:247:100        # dns.csaonline.de
+2a02:c206:2156:7915::1                  # ada.openbld.net
 2a02:c206:2172:9461::1                  # ric.openbld.net
 2a02:c206:3007:388::1                   # dns.christian.moe, dns.imchristian.de
 2a02:c207:3005:3352::1                  # dns.kastner-online.de
@@ -1288,7 +1086,6 @@
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
 2a03:94e3:222b::1032                    # ams01.dnscry.pt
-2a03:94e3:2317::                        # dns.anon.no
 2a03:b0c0:1:d0::ebe:d001                # doh.dnscrypt.uk
 2a03:b0c0:3:d0::2b46:d001               # c.cicitt.ch
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
@@ -1385,8 +1182,8 @@
 2a0e:6901:201:6:5054:ff:fe21:a3b5       # dns.nextdns.io
 2a0e:6901:301:a:5054:ff:fe14:4256       # dns.nextdns.io
 2a0e:6901:410:25:5054:ff:fe1c:7c81      # dns.nextdns.io
-2a0e:6901:504:988:26a3:f0ff:fe4a:a9c7   # dns.nextdns.io
-2a0e:6902:2002:12b:5054:ff:fed7:6b78    # chromium.dns.nextdns.io, dns.nextdns.io, dns2.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2a0e:6901:504:988:26a3:f0ff:fe4a:a9c7   # chromium.dns.nextdns.io, dns.nextdns.io, firefox.dns.nextdns.io, steering.nextdns.io
+2a0e:6902:2002:12b:5054:ff:fed7:6b78    # dns.nextdns.io
 2a0e:6a80:3:669::                       # fra01.dnscry.pt
 2a0e:97c0:38f::2                        # dns.home.daniil.it
 2a0e:97c0:3e3:bf2::1                    # resolver.rferee.dev
