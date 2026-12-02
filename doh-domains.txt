@@ -42,6 +42,7 @@ adguard.aa4.co.uk
 adguard.abd.ong
 adguard.ajinga.net
 adguard.alu.dog
+adguard.beliefanx.cn
 adguard.bitteeinbyte.de
 adguard.bonis.de
 adguard.bonsirven.eu
@@ -170,7 +171,6 @@ cph01.dnscry.pt
 crypto.sx
 cryptostorm.is
 cube.neubsi.at
-cubedns.com
 cvt01.dnscry.pt
 cynntex.fun
 d.adguard-dns.com
@@ -339,7 +339,6 @@ dns.dotnet.win
 dns.dremaxx.de
 dns.dynx.pro
 dns.eddi.net
-dns.edgeburnmedia.com
 dns.edison42.dev
 dns.efficientdocuments.com
 dns.elemental.software
@@ -384,7 +383,6 @@ dns.google
 dns.google.com
 dns.grqu.de
 dns.guard.io
-dns.guardmydns.com
 dns.gutwe.in
 dns.ha-dvin.pp.ua
 dns.hahnjo.de
@@ -979,6 +977,7 @@ lastentarvike.fi
 lax01.dnscry.pt
 lax02.dnscry.pt
 lelux.fi
+lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
