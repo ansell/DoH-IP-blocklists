@@ -163,7 +163,6 @@ dns.editechstudio.com
 dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
-dns.enzonix.com
 dns.feldy.my.id
 dns.fgbk.net
 dns.frank-ruan.com
@@ -234,6 +233,7 @@ dns.seia.io
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
+dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.stvsk.ml
@@ -247,7 +247,6 @@ dns.trust404.win
 dns.uplenk.com
 dns.us.futuredns.eu.org
 dns.vinokurov.tk
-dns.vip-kingstore.xyz
 dns.vishalk.com
 dns.vojtat.cz
 dns.wahr.top
@@ -287,7 +286,6 @@ dnsovertls2.sinodun.com
 dnsovertls3.sinodun.com
 dnsse-noads.alekberg.net
 dnsvps.familiamv.ml
-do-39574-tr.xyz
 doh-ch.blahdns.com
 doh-fi.blahdns.com
 doh-jp.blahdns.com
@@ -325,7 +323,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
