@@ -40,7 +40,6 @@ adguard.kss.ovh
 adguard.lista.my.id
 adguard.marto.si
 adguard.mattiafenzi.uk
-adguard.meddy94.de
 adguard.mrmartian.co
 adguard.nielsvoorn.nl
 adguard.oms-ctr.ru
@@ -59,6 +58,7 @@ apne1.dns.terumi.club
 asia.dnscepat.id
 at-wie-w-p-1.nashkan.net
 ath01.dnscry.pt
+atris.cyou
 au.rslvr.eu
 awan.ftp.sh
 b.family.ns.dnslify.com
@@ -98,6 +98,7 @@ de-d2.foxyfy.net
 de-f1.foxyfy.net
 de.adhole.org
 de.teradns.org
+deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -143,6 +144,7 @@ dns.cooluc.com
 dns.criena.net
 dns.cwlys.com
 dns.cybershell.xyz
+dns.cybertonic.tech
 dns.d365.in
 dns.d96.info
 dns.de.futuredns.eu.org
@@ -374,6 +376,9 @@ fr-gra-w-f-1.nashkan.net
 fr-gra-w-p-1.nashkan.net
 fra1.eyecay.xyz
 gateway.fomichev.cloud
+gb-lon-w-f-1.nashkan.net
+gb-lon-w-p-1.nashkan.net
+gb-lon-w-p-2.nashkan.net
 gclouddns.com
 geshido.vpn.geshido.ru
 gibblets.top
@@ -402,6 +407,7 @@ iris.woozeno.eu
 irre.li
 jambi.undo.it
 jit.ddns.net
+jp-tyo-w-p-1.nashkan.net
 jp.68360612.xyz
 jp.gridns.xyz
 jp.ray0512.win
@@ -417,8 +423,8 @@ ko-18948-tr.xyz
 korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
+kx-97795-tr.xyz
 la.ray0512.win
-lesuo.top
 lim01.dnscry.pt
 lim02.dnscry.pt
 local.sufly.top
@@ -454,6 +460,8 @@ net01.youcef.io
 nightlymoon.us.kg
 nindy-is.so-gorgeo.us.kg
 nl-ams2.doh.sb
+nl-dro-w-f-1.nashkan.net
+nl-dro-w-p-1.nashkan.net
 nl.rslvr.eu
 nora-is.so-gorgeo.us.kg
 nova-is.so-gorgeo.us.kg
