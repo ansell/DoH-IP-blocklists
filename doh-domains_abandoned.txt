@@ -23,7 +23,6 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
-adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
 adguard.blogssl.com
@@ -41,6 +40,7 @@ adguard.kss.ovh
 adguard.lista.my.id
 adguard.marto.si
 adguard.mattiafenzi.uk
+adguard.meddy94.de
 adguard.mrmartian.co
 adguard.nielsvoorn.nl
 adguard.oms-ctr.ru
@@ -92,7 +92,6 @@ console.carestyle.org
 cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
-cynntex.fun
 d.bod.lol
 d.niaox.com
 de-d2.foxyfy.net
@@ -283,7 +282,6 @@ dnsovertls2.sinodun.com
 dnsovertls3.sinodun.com
 dnsse-noads.alekberg.net
 dnsvps.familiamv.ml
-do-39574-tr.xyz
 doh-ch.blahdns.com
 doh-fi.blahdns.com
 doh-jp.blahdns.com
@@ -384,6 +382,7 @@ groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
 ha.o51r15.com
+hfgx.shop
 hk.rslvr.eu
 hk2.ooroot.com
 hkname.freecdn.one
@@ -443,7 +442,6 @@ mita-is.so-gorgeo.us.kg
 mnrv.trade
 mru01.dnscry.pt
 msr177.com
-myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
@@ -556,7 +554,6 @@ www.elshad-adgh-dns.ru
 www.memorialus.eu.org
 www.pukanuragan.ru
 www.zburger.top
-xholgm.top
 xmr.land
 xorbiadns.com
 xray.krnl.eu
