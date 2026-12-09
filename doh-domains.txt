@@ -187,6 +187,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -307,6 +308,7 @@ dns.crystalyx.net
 dns.csa-rz.de
 dns.csaonline.de
 dns.csswg.org
+dns.cybertonic.tech
 dns.cynthialabs.net
 dns.d4d.moe
 dns.d94.xyz
@@ -678,6 +680,7 @@ dnsse.alekberg.net
 dnstls.mobik.com
 dnsvps.familiamv.net
 dnswebvsn.com
+do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 dog.dns.qwer.pw
@@ -864,6 +867,7 @@ family.freedns.controld.com
 family.mydns.network
 family.rabbitdns.org
 familyshield.opendns.com
+farewellkou.click
 fdns1.dismail.de
 fdns2.dismail.de
 fezgate.ovh
@@ -885,8 +889,6 @@ frog.dns.qwer.pw
 fuchur.pentament.de
 fwgw.orangepipc.mywire.org
 galileo.math.unipd.it
-gb-cov-w-f-1.nashkan.net
-gb-cov-w-p-1.nashkan.net
 geg01.dnscry.pt
 getdnsapi.net
 google-public-dns-a.google.com
@@ -957,6 +959,7 @@ kids.ns.nwps.fi
 kilabit.info
 kiri.nonexiste.net
 kiv01.dnscry.pt
+ko-18948-tr.xyz
 kr-sel.doh.sb
 kr1.ooroot.com
 kr2.ooroot.com
@@ -971,6 +974,7 @@ lastentarvike.fi
 lax01.dnscry.pt
 lax02.dnscry.pt
 lelux.fi
+lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
@@ -1196,7 +1200,6 @@ seoul.dnsovertor.cc
 sg-dns1.bancuh.com
 sg-sin.doh.sb
 sg-w-f-1.nashkan.net
-sg-w-p-1.nashkan.net
 sg.yepdns.com
 sg01.dns4me.net
 sg1.dnswarden.com
@@ -1264,16 +1267,8 @@ unicast.censurfridns.dk
 unicast.uncensoreddns.org
 united-arab-emirates.privacy-dns.pw
 urology.wiki
-us-chi-w-f-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-f-1.nashkan.net
-us-kan-w-p-1.nashkan.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
 us-sj.foxyfy.net
@@ -1314,6 +1309,7 @@ www.unasw.eu
 wyx.cloud
 xbcpb668.com
 xenergy.cc
+xholgm.top
 xn--durhre-yxa.de
 yhz01.dnscry.pt
 your-dns.run
