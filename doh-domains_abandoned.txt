@@ -23,6 +23,7 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
+adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
 adguard.blogssl.com
@@ -100,7 +101,6 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -157,6 +157,7 @@ dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
 dns.east.comss.one
+dns.edgy.network
 dns.editechstudio.com
 dns.ellichua.com
 dns.emeraldonion.org
@@ -423,9 +424,7 @@ kids.dns0.eu
 korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
-kx-97795-tr.xyz
 la.ray0512.win
-lesuo.top
 lim01.dnscry.pt
 lim02.dnscry.pt
 local.sufly.top
@@ -514,6 +513,8 @@ resolver-eu.lelux.fi
 resolver.dnsprivacy.org.uk
 resolver.noaddns.com
 revelio.top
+ro-buc-w-f-1.nashkan.net
+ro-buc-w-p-1.nashkan.net
 sby-doh.limotelu.org
 secondary.dns.seia.io
 secure-dns.dns-ga.de
