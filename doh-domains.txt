@@ -565,7 +565,6 @@ dns.skrep.in
 dns.slinkyman.net
 dns.smartguard.io
 dns.soldier.terumi.club
-dns.spil.co.id
 dns.spirio.fr
 dns.sstomp.nl
 dns.startupstack.tech
@@ -899,6 +898,7 @@ han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
 helios.plan9-dns.com
+hfgx.shop
 himedns.com
 hitian.me
 hk-hkg.doh.sb
@@ -968,7 +968,6 @@ lastentarvike.fi
 lax01.dnscry.pt
 lax02.dnscry.pt
 lelux.fi
-lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
@@ -1012,8 +1011,8 @@ morbitzer.de
 mozilla.cloudflare-dns.com
 muc01.dnscry.pt
 muli.stusta.mhn.de
-multi.dns.marbledfennec.net
 muxyuji.ru
+myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
@@ -1190,7 +1189,6 @@ security.rabbitdns.org
 seoul.dnsovertor.cc
 sg-dns1.bancuh.com
 sg-sin.doh.sb
-sg-w-f-1.nashkan.net
 sg.yepdns.com
 sg01.dns4me.net
 sg1.dnswarden.com
