@@ -183,7 +183,6 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
-deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -207,7 +206,6 @@ dns-tls.bitwiseshift.net
 dns-unfiltered.adguard.com
 dns.0ooo.icu
 dns.13evl.com
-dns.23-4.cn
 dns.233py.com
 dns.354688.xyz
 dns.3wv.de
@@ -674,6 +672,7 @@ dnsse.alekberg.net
 dnstls.mobik.com
 dnsvps.familiamv.net
 dnswebvsn.com
+do-39574-tr.xyz
 do.dnscrypt.uk
 do.shimul.me
 dog.dns.qwer.pw
@@ -898,7 +897,6 @@ han01.dnscry.pt
 hard.dnsforge.de
 hel01.dnscry.pt
 helios.plan9-dns.com
-hfgx.shop
 himedns.com
 hitian.me
 hk-hkg.doh.sb
@@ -1012,7 +1010,6 @@ mozilla.cloudflare-dns.com
 muc01.dnscry.pt
 muli.stusta.mhn.de
 muxyuji.ru
-myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net
