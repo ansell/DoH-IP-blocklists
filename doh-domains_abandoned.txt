@@ -23,7 +23,6 @@ adguard-dns.rouga.ch
 adguard-dns.turker.info
 adguard-ironhide.ultima-thule.ru
 adguard-server.cf
-adguard.ajinga.net
 adguard.ambiya.net
 adguard.avdkishore.dev
 adguard.blogssl.com
@@ -49,6 +48,9 @@ adguard.sscw.win
 adguard.taxiora.tn
 adguard.wirimij.nl
 adguardh.ga
+ae-fuj-w-p-1.nashkan.net
+ae-fuj-w-p-2.nashkan.net
+ae-fuj-w-p-3.nashkan.net
 aerodrorne.vip
 affcdn.net
 ag.hostme.co.il
@@ -93,7 +95,6 @@ console.carestyle.org
 cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
-cynntex.fun
 d.bod.lol
 d.niaox.com
 de-d2.foxyfy.net
@@ -112,7 +113,6 @@ dns-ovh.panszelescik.pl
 dns-weblock.wevpn.com
 dns.0rz.ing
 dns.0x55.net
-dns.23-4.cn
 dns.233py.com.cdn.cloudflare.net
 dns.240527.xyz
 dns.444723.xyz
@@ -144,11 +144,11 @@ dns.chocolatezz.xyz
 dns.cloud88.com.au
 dns.cloudseriousshit.com
 dns.comeonjames.club
+dns.containerpi.com
 dns.cooluc.com
 dns.criena.net
 dns.cwlys.com
 dns.cybershell.xyz
-dns.cybertonic.tech
 dns.d365.in
 dns.d96.info
 dns.de.futuredns.eu.org
@@ -288,6 +288,7 @@ dnsovertls2.sinodun.com
 dnsovertls3.sinodun.com
 dnsse-noads.alekberg.net
 dnsvps.familiamv.ml
+do-39574-tr.xyz
 doh-ch.blahdns.com
 doh-fi.blahdns.com
 doh-jp.blahdns.com
@@ -426,6 +427,7 @@ kids.dns0.eu
 korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
+kx-97795-tr.xyz
 la.ray0512.win
 lesuo.top
 lim01.dnscry.pt
@@ -481,6 +483,7 @@ ns2-doh.iriseden.fr
 ns2.dnsprivacy.at
 ns3.cx
 ns3.link
+ntwrkh.pro
 nue2.moderateinfra.net
 ny.teradns.org
 ny1.nixnet.xyz
