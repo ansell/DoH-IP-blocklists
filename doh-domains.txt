@@ -182,6 +182,7 @@ de-fra.doh.sb
 de-fsn-w-p-1.nashkan.net
 de.dns.privex.io
 de01.dns4me.net
+deep-henchman-excuse.cfd
 deic-lgb.anycast.censurfridns.dk
 deic-lgb.anycast.uncensoreddns.org
 deic-ore.anycast.censurfridns.dk
@@ -306,7 +307,6 @@ dns.cybertonic.tech
 dns.cynthialabs.net
 dns.d4d.moe
 dns.d94.xyz
-dns.daarrk.tech
 dns.daemon.za.net
 dns.dallinbryce.com
 dns.datenquark.de
@@ -604,7 +604,6 @@ dns.vaioswolke.xyz
 dns.vault81.de
 dns.velyn.my.id
 dns.vinnyp.xyz
-dns.vip-kingstore.xyz
 dns.vmath.my.id
 dns.vod11.xyz
 dns.w3ctag.org
@@ -756,7 +755,6 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
@@ -919,6 +917,7 @@ ie01.dns4me.net
 ihctw.synology.me
 iij.jp
 ikarosalpha.xyz
+imperio.top
 in-blr.doh.sb
 india.privacy-dns.pw
 ines.zfn.uni-bremen.de
@@ -960,6 +959,7 @@ kr2.ooroot.com
 kracon.anycast.uncensoreddns.org
 kronos.plan9-dns.com
 krtekvpn.duckdns.org
+kx-97795-tr.xyz
 kz-pav-w-p-1.nashkan.net
 las-vegas.privacy-dns.pw
 las01.dnscry.pt
@@ -967,6 +967,7 @@ lastentarvike.fi
 lax01.dnscry.pt
 lax02.dnscry.pt
 lelux.fi
+lesuo.top
 lewsha.lol
 lifeisa.live
 lindung.pp.ua
@@ -1012,6 +1013,7 @@ muc01.dnscry.pt
 muli.stusta.mhn.de
 multi.dns.marbledfennec.net
 muxyuji.ru
+myatris.sbs
 n5.lsasss.com
 najiakeji.top
 nanopi.cybergroove.net

@@ -102,7 +102,6 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -150,6 +149,7 @@ dns.cwlys.com
 dns.cybershell.xyz
 dns.d365.in
 dns.d96.info
+dns.daarrk.tech
 dns.daw.dev
 dns.de.futuredns.eu.org
 dns.dns-over-https.com
@@ -250,6 +250,7 @@ dns.trust404.win
 dns.uplenk.com
 dns.us.futuredns.eu.org
 dns.vinokurov.tk
+dns.vip-kingstore.xyz
 dns.vishalk.com
 dns.vojtat.cz
 dns.wahr.top
@@ -326,6 +327,7 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
+doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
@@ -403,7 +405,6 @@ i.233py.com.a.bdydns.com
 i.passcloud.xyz
 iana.tenta.io
 id.terra.my.id
-imperio.top
 inde.ragnvindr.org
 iris.woozeno.eu
 irre.li
@@ -424,9 +425,7 @@ kids.dns0.eu
 korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
-kx-97795-tr.xyz
 la.ray0512.win
-lesuo.top
 lim01.dnscry.pt
 lim02.dnscry.pt
 local.sufly.top
@@ -450,7 +449,6 @@ mita-is.so-gorgeo.us.kg
 mnrv.trade
 mru01.dnscry.pt
 msr177.com
-myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
