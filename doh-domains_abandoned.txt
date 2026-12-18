@@ -76,7 +76,6 @@ biying.flymlc.com
 bl.eq.md
 bld.sys-adm.in
 blitz.ahadns.com
-blockerads.multimediaconcept.fr
 bog01.dnscry.pt
 bom01.dnscry.pt
 br.servers.legat.ml
@@ -158,7 +157,6 @@ dns.dnssilo.top
 dns.doh.my.id
 dns.dooks.uk
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.editechstudio.com
