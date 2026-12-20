@@ -26,6 +26,7 @@ adblock.krctech.dev
 adblock.leenit.kr
 adblock.mydns.network
 adblockersite.com
+addns1.m-it.ro
 adfiltro.fun
 adfree.usableprivacy.net
 adfreedns.top
@@ -800,7 +801,6 @@ doh003.280blocker.net
 doh1.b-cdn.net
 doh2.b-cdn.net
 doh2.gslb2.xfinity.com
-dohdot.coxlab.net
 dohtrial.att.net
 dooh.cloudflare-dns.com
 dot-de.blahdns.com
