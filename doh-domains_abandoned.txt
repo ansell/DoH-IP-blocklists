@@ -56,6 +56,7 @@ aerodrorne.vip
 affcdn.net
 ag.hostme.co.il
 agh.workfordemo.co.in
+ahoj.email
 aihe.app
 anydoh.sidnlabs.nl
 apne1.dns.terumi.club
@@ -77,6 +78,7 @@ biying.flymlc.com
 bl.eq.md
 bld.sys-adm.in
 blitz.ahadns.com
+bne01.dnscry.pt
 bog01.dnscry.pt
 bom01.dnscry.pt
 br.servers.legat.ml
@@ -102,7 +104,6 @@ de-f1.foxyfy.net
 de-fra-w-p-1.nashkan.net
 de.adhole.org
 de.teradns.org
-deep-henchman-excuse.cfd
 dfw01.dnscry.pt
 dgca.myds.me
 dns-asia.wugui.zone
@@ -359,7 +360,6 @@ dot.no.ahadns.net
 dot.ny.ahadns.net
 dot.occ.top
 dot.pl.ahadns.net
-droyd.top
 drs.rustsword.com
 ecs-doh.dnswarden.com
 edgy-dns.com
@@ -376,6 +376,7 @@ fet01.dnscry.pt
 fi.doh.dns.snopyta.org
 fidelius.top
 fjr01.dnscry.pt
+fnt01.dnscry.pt
 fr-gra-w-f-1.nashkan.net
 fr-gra-w-p-1.nashkan.net
 fra1.eyecay.xyz
@@ -392,7 +393,9 @@ glacius.top
 groupy.ga
 gru01.dnscry.pt
 guard.sntrk.ru
+gva01.dnscry.pt
 ha.o51r15.com
+haf01.dnscry.pt
 hk.rslvr.eu
 hk2.ooroot.com
 hkname.freecdn.one
@@ -409,6 +412,7 @@ iris.woozeno.eu
 irre.li
 jambi.undo.it
 jit.ddns.net
+jkt01.dnscry.pt
 jp-tyo-w-p-1.nashkan.net
 jp.68360612.xyz
 jp.gridns.xyz
@@ -425,6 +429,7 @@ korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
 la.ray0512.win
+lesuo.top
 lim01.dnscry.pt
 lim02.dnscry.pt
 local.sufly.top
@@ -442,13 +447,13 @@ mecca-is.so-gorgeo.us.kg
 mendozasdelivery.com
 michelo.line.pm
 mikezhang.xyz
+mil01.dnscry.pt
 miniapp.global
 minilla.store
 mita-is.so-gorgeo.us.kg
 mnrv.trade
 mru01.dnscry.pt
 msr177.com
-myatris.sbs
 myrra-is.so-gorgeo.us.kg
 n0.eu
 naganohara-yoimiya.momokko.moe
@@ -529,18 +534,21 @@ sg.rslvr.eu
 sg.teradns.org
 sin01.dnscry.pt
 sitha-is.so-gorgeo.us.kg
+sjc01.dnscry.pt
 snoke.meganerd.nl
 squidmall.vip
 sriedmueadguard.casa
 surt.ml
 syd01.dnscry.pt
 t2c.240130034.xyz
+tbs01.dnscry.pt
 tecdrive.site
 tetty-is.so-gorgeo.us.kg
 thanos.pleumkungz.com
 tls-dns-u.odvr.dns-oarc.net
 tlv01.dnscry.pt
 tlz.asia
+tsm01.dnscry.pt
 tundranet.hec.to
 tuskythehusky.tech
 tw2.ooroot.com
@@ -584,4 +592,5 @@ ychen.cf
 ychen.ga
 ychen.gq
 yussy-is.so-gorgeo.us.kg
+zakaria.website
 zero.dns0.eu
