@@ -428,6 +428,7 @@ korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
 la.ray0512.win
+lesuo.top
 lim01.dnscry.pt
 lim02.dnscry.pt
 local.sufly.top
@@ -581,6 +582,7 @@ www.elshad-adgh-dns.ru
 www.memorialus.eu.org
 www.pukanuragan.ru
 www.zburger.top
+xholgm.top
 xmr.land
 xorbiadns.com
 xray.krnl.eu
