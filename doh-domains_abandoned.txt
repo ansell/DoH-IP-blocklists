@@ -432,7 +432,6 @@ kswro.web.id
 la.ray0512.win
 lim01.dnscry.pt
 lim02.dnscry.pt
-local.sufly.top
 lon-dns.bitdefender.net
 lukscasino-479-tr.xyz
 lukscasino-929-tr.xyz
