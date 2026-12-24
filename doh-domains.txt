@@ -325,6 +325,7 @@ dns.dns-53.com
 dns.dns-53.uk
 dns.dns-53.us
 dns.dnsguard.pub
+dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
@@ -656,7 +657,6 @@ dnsblock.grisumedia.de
 dnscache.e-utp.net
 dnscache0.ns71.net
 dnsdoh.art
-dnsenc.com
 dnses.alekberg.net
 dnsforfamily.com
 dnsforge.de
@@ -754,6 +754,7 @@ doh.max.net.id
 doh.mmmalia.com
 doh.mullvad.net
 doh.nic.lv
+doh.niyawe.de
 doh.nl.ahadns.net
 doh.northeu.pi-dns.com
 doh.ntu.ssooss.win
