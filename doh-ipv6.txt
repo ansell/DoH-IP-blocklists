@@ -57,7 +57,7 @@
 2001:4ba0:cafe:745::19                  # dns.expert
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
-2001:558:fd00:ca::5                     # doh.xfinity.com, doh2.gslb2.xfinity.com
+2001:558:fd00:ca::a                     # doh.xfinity.com, doh2.gslb2.xfinity.com
 2001:558:fe21:6b:96:113:151:145         # dot.xfinity.com
 2001:578:3f::30                         # doh.cox.net, dot.cox.net
 2001:620:0:ff::2                        # dns.switch.ch
@@ -116,14 +116,15 @@
 2001:df4:b100:3:1:1:730a:2cd2           # dns1.server.my.id
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
 2001:e68:5414:26e8::10                  # dns.surobe.com
-2003:180:2::4:0:53                      # dns.telekom.de
-2003:180:2:b000:0:4:0:53                # dns.telekom.de
+2003:180:2:4000:0:4:0:53                # dns.telekom.de
+2003:180:2:7000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2003:a:36f:4f00::1                      # dns.faked.org
 2400:3200::1                            # dns.alidns.com
 2400:3200:baba::1                       # dns.alidns.com
 2400:4052:3a00:d900:be24:11ff:fe2b:c18b # dns.soldier.terumi.club
+2400:52e0:1a04::1310:1                  # doh2.b-cdn.net
 2400:6180:0:d0::5f73:4001               # doh.tiar.app, dot.tiar.app
 2400:6180:0:d0::f7:1001                 # sg-dns1.bancuh.com
 2400:6180:100:d0::4e0:6001              # do.shimul.me
@@ -178,7 +179,7 @@
 2407:3640:2317:1657::1                  # kilabit.info
 2408:4003:10b8:9ae9:5ef8:7292:9141:6f67 # dns.ikataruto.com
 2408:400a:779:a00::aaaa                 # dns.imaicool.com
-2408:8207:2690:5990:2f1:f3ff:fe20:3c75  # local.sufly.top
+2408:8207:2692:31e0:2f1:f3ff:fe20:3c75  # local.sufly.top
 240d:c000:2010:1e00:6:52dc:f6a:9874     # dns.weixin.qq.com.cn
 240d:c000:2010:1e00:6:52dc:fa7:17a4     # dns.weixin.qq.com.cn
 240d:c000:f000:ea00:70d8:5996:f8e4:0    # dns.flymc.cc
@@ -230,14 +231,14 @@
 2600:4c00:80:8::a                       # atl01.dnscry.pt
 2600:6c7f:f000:202::7                   # doh-01.spectrum.com
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
-2600:9000:28a3:1200:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:5200:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:5600:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:7000:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:1600:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:3400:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:3e00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:4e00:f:5c7a:55c0:93a1    # eth.link
 2600:9000:28a3:a00:f:5c7a:55c0:93a1     # eth.link
-2600:9000:28a3:c000:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:d800:f:5c7a:55c0:93a1    # eth.link
-2600:9000:28a3:fa00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:be00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:de00:f:5c7a:55c0:93a1    # eth.link
+2600:9000:28a3:ea00:f:5c7a:55c0:93a1    # eth.link
 2602:f7f8:2:c::a                        # nyc01.dnscry.pt
 2602:f7f8:7:d::a                        # lax01.dnscry.pt
 2602:f7f8:b:401::a                      # mia01.dnscry.pt
@@ -1169,6 +1170,7 @@
 2a01:4f9:2b:1305::2                     # dns.froth.zone
 2a01:4f9:c010:2b9f::2                   # fuchur.pentament.de
 2a01:4f9:c010:9863::1                   # resolver-eu.haringstad.com
+2a01:4f9:c010:d7f4::1                   # dns.anon.no
 2a01:4f9:c010:e00e::2                   # dns.vaioswolke.xyz
 2a01:4f9:c011:aa31::1                   # kids.ns.nwps.fi
 2a01:4f9:c011:addc::1                   # dns.braene.com
@@ -1250,8 +1252,8 @@
 2a02:26f7:98:0:ace0:5b0e::              # mask-h2.icloud.com, mask.icloud.com
 2a02:26f7:98:0:ace0:5b0f::              # mask-h2.icloud.com, mask.icloud.com
 2a02:4780:14:5ad4::1                    # dns.redhosting.com.ar
-2a02:4780:4b:25f0:7ee:c545:57:3828      # blockerads.multimediaconcept.fr
-2a02:4780:4d:9cde:a04b:51ff:dc6f:505d   # blockerads.multimediaconcept.fr
+2a02:4780:4b:7b39:d23e:8cf0:1e06:e7f7   # blockerads.multimediaconcept.fr
+2a02:4780:4c:7d43:7638:1271:c678:7ad4   # blockerads.multimediaconcept.fr
 2a02:6b8:0:1::feed:a11                  # family.dot.dns.yandex.net, secondary.family.dns.yandex.ru
 2a02:6b8:0:1::feed:bad                  # safe.dot.dns.yandex.net, secondary.safe.dns.yandex.ru
 2a02:6b8:0:1::feed:ff                   # common.dot.dns.yandex.net, secondary.dns.yandex.ru
@@ -1261,7 +1263,7 @@
 2a02:6b8::feed:ff                       # common.dot.dns.yandex.net
 2a02:6ca3:0:1::2                        # dns.levonet.sk
 2a02:6ca3:0:2::2                        # dns.levonet.sk
-2a02:6ea0:e237::1504:1                  # doh1.b-cdn.net, doh2.b-cdn.net
+2a02:6ea0:e237::1504:1                  # doh1.b-cdn.net
 2a02:8106:180:5500::1                   # 3dns.eu
 2a02:88:1:e:807::101                    # dns.cert.ee
 2a02:88:1:e:807::99                     # dns.cert.ee
@@ -1295,7 +1297,7 @@
 2a03:7900:2:0:31:3:104:161              # nat64.tuxis.nl
 2a03:94e0:1804::1                       # ns4.opennameserver.org
 2a03:94e0:271f::5b1                     # trf01.dnscry.pt
-2a03:94e3:2317::                        # dns.anon.no
+2a03:94e3:222b::1032                    # ams01.dnscry.pt
 2a03:b0c0:1:d0::ebe:d001                # doh.dnscrypt.uk
 2a03:b0c0:3:d0::2b46:d001               # c.cicitt.ch
 2a03:c7c0:52:2641:180::13               # mad01.dnscry.pt
