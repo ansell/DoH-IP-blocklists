@@ -49,6 +49,7 @@ adguard.sparshbajaj.me
 adguard.sscw.win
 adguard.taxiora.tn
 adguard.wirimij.nl
+adguard1.jsanagustin.net
 adguardh.ga
 ae-fuj-w-p-1.nashkan.net
 ae-fuj-w-p-2.nashkan.net
@@ -242,6 +243,7 @@ dns.seia.io
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
+dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.spil.co.id

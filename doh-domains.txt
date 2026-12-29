@@ -73,7 +73,6 @@ adguard.shutgaming.net
 adguard.shuting.idv.tw
 adguard.twotigers.xyz
 adguard.zachitect.com
-adguard1.jsanagustin.net
 adguard1.leadmon.net
 adguardhome.atakorah.com
 adl.adfilter.net
@@ -549,7 +548,6 @@ dns.shareworx.net
 dns.shecan.ir
 dns.silen.org
 dns.silentlybren.com
-dns.simplylinux.ch
 dns.sindominio.net
 dns.skrep.eu
 dns.skrep.in
