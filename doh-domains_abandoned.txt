@@ -217,7 +217,6 @@ dns.msxnet.ru
 dns.muxinghe.cn
 dns.ndo.dev
 dns.neowutran.ovh
-dns.netvpn.net
 dns.nhtsky.com
 dns.nightlymoon.us.kg
 dns.nixnet.xyz
